@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CSS Overview
 
 ## Definition
@@ -48,3 +49,7 @@ CSS is essential in web development because:
 - It supports accessibility standards for inclusive web design
 - It allows for creative expression and branding in digital interfaces
 - It works alongside HTML and JavaScript to create complete web applications
+=======
+# CSS
+This repository contains my CSS practice projects, including layouts, styling techniques, responsive design, flexbox, grid, and animations.
+>>>>>>> 05aff549ea4b20a1421804101c3730264c79e887
